@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chandan Tree / चंदन - Complete Guide</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --accent-color: #8d6e63;
+      --background-color: #faf4f0;
+      --text-color: #2a2a2a;
+      --heading-color: #ff3333;
+    }
+
+    body {
+      background-color: var(--background-color);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    .slider {
+      width: 90%;
+      max-width: 760px;
+      height: 420px;
+      position: relative;
+      margin: 22px auto;
+      overflow: hidden;
+      border-radius: 14px;
+      box-shadow: 0 0 18px rgba(0,0,0,0.25);
+      background: #fff;
+    }
+
+    .slides {
+      width: 400%;
+      height: 100%;
+      display: flex;
+      transition: transform 0.6s ease;
+    }
+
+    .slide { width: 25%; flex-shrink: 0; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; }
+
+    input[type="radio"] { display: none; }
+
+    .navigation-manual {
+      position: absolute; bottom: 18px; width: 100%;
+      display: flex; justify-content: center; gap: 10px; z-index: 10;
+    }
+
+    .manual-btn {
+      width: 12px; height: 12px;
+      border: 2px solid #fff; border-radius: 50%;
+      cursor: pointer; transition: background 0.3s ease;
+      background: rgba(255,255,255,0.4);
+    }
+    .manual-btn:hover { background: #fff; }
+
+    #radio1:checked ~ .slides { transform: translateX(0); }
+    #radio2:checked ~ .slides { transform: translateX(-25%); }
+    #radio3:checked ~ .slides { transform: translateX(-50%); }
+    #radio4:checked ~ .slides { transform: translateX(-75%); }
+
+    #radio1:checked ~ .navigation-manual .manual-btn:nth-child(1),
+    #radio2:checked ~ .navigation-manual .manual-btn:nth-child(2),
+    #radio3:checked ~ .navigation-manual .manual-btn:nth-child(3),
+    #radio4:checked ~ .navigation-manual .manual-btn:nth-child(4) {
+      background: #fff;
+    }
+
+    h1, h2 {
+      font-family: 'Merriweather', serif;
+      color: var(--heading-color);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    header {
+      background: linear-gradient(90deg, #6d4c41 0%, #4e342e 100%);
+      color: white;
+      padding: 2.2rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    header h1 { font-size: 2.4rem; margin-bottom: 0.35rem; }
+
+    main { max-width: 980px; margin: 2rem auto; padding: 0 1rem; }
+
+    section {
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 8px 16px rgba(77, 54, 42, 0.2);
+      padding: 1.8rem 2rem;
+      margin-bottom: 2.4rem;
+      transition: transform 0.5s ease, opacity 0.6s ease;
+      opacity: 0; transform: translateY(20px);
+    }
+    section.slide-in-left { opacity: 1; transform: translateY(0); }
+
+    h2 {
+      border-bottom: 3px solid var(--accent-color);
+      padding-bottom: 0.35rem; margin-bottom: 1.2rem;
+    }
+
+    ul { list-style-type: disc; margin-left: 1.5rem; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+    .gallery img {
+      width: 100%; height: 260px; object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(77, 54, 42, 0.25);
+      transition: transform 0.25s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover { transform: scale(1.04); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Chandan Tree (Santalum album) | चंदन वृक्ष मार्गदर्शक</h1>
+    <p>Sacred • Medicinal • Aromatic wood</p>
+
+    <div class="slider">
+      <input type="radio" name="radio-btn" id="radio1" checked>
+      <input type="radio" name="radio-btn" id="radio2">
+      <input type="radio" name="radio-btn" id="radio3">
+      <input type="radio" name="radio-btn" id="radio4">
+
+      <div class="slides">
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/84/a3/bb/84a3bb69b2c303bff145aa7af0d87826.jpg" alt="Chandan flowers">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/44/5f/2b/445f2b74610eefa55c00df3c20a0d5dc.jpg" alt="Sandalwood tree">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/cb/fc/44/cbfc441fb421696f1f130050a86bb646.jpg" alt="Sandalwood logs">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/f5/98/c6/f598c6b4d71d048423a6f3c1577b816d.jpg" alt="Sandalwood powder used in rituals">
+        </div>
+      </div>
+
+      <div class="navigation-manual">
+        <label for="radio1" class="manual-btn"></label>
+        <label for="radio2" class="manual-btn"></label>
+        <label for="radio3" class="manual-btn"></label>
+        <label for="radio4" class="manual-btn"></label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Chandan Tree</h2>
+      <dl>
+        <dt>Scientific Name:</dt>
+        <dd><em>Santalum album</em></dd>
+
+        <dt>Common Names:</dt>
+        <dd>Sandalwood, Chandan, चंदन</dd>
+
+        <dt>Maximum Height:</dt>
+        <dd>10 – 15 meters</dd>
+
+        <dt>Native Region:</dt>
+        <dd>India, Southeast Asia</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Introduction / परिचय</h2>
+      <p>
+        The Chandan tree (Santalum album), also known as Sandalwood, is a sacred and valuable tree native to India. Its wood is aromatic and is widely used in rituals, Ayurvedic medicine, perfumery, and carving. Chandan paste is considered holy and is applied on the forehead in Hindu traditions.
+      </p>
+      <hr>
+      <p>
+        चंदन वृक्ष (Santalum album) हा भारतात आढळणारा एक पवित्र व मौल्यवान वृक्ष आहे. याचे लाकूड सुगंधी असून धार्मिक विधी, आयुर्वेदिक औषधे, इत्र व कोरीवकाम यासाठी वापरले जाते. चंदनाचा लेप पवित्र मानला जातो व हिंदू परंपरेत कपाळावर लावला जातो.
+      </p>
+    </section>
+
+    <section>
+      <h2>Botanical Characteristics / वनस्पतीशास्त्रीय वैशिष्ट्ये</h2>
+      <ul>
+        <li>Medium-sized evergreen tree, grows up to 15 m tall.</li>
+        <li>Leaves are oval, green, smooth, and opposite.</li>
+        <li>Flowers are small, purple to maroon in clusters.</li>
+        <li>Wood is yellowish-brown, highly aromatic.</li>
+        <li>Roots and heartwood contain essential oil with fragrance.</li>
+      </ul>
+      <hr>
+      <ul>
+        <li>मध्यम आकाराचे सदाहरित झाड, १५ मीटरपर्यंत वाढते.</li>
+        <li>पाने अंडाकृती, गुळगुळीत, हिरवी व समोरासमोर असतात.</li>
+        <li>फुले लहान, जांभळट ते गडद रंगाची व गुच्छामध्ये येतात.</li>
+        <li>लाकूड पिवळसर-तपकिरी व सुगंधी असते.</li>
+        <li>मुळे व मध्यभागी असलेल्या लाकडात सुगंधी तेल असते.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Uses & Importance / उपयोग आणि महत्त्व</h2>
+      <p>
+        Sandalwood is highly valued for its fragrance and medicinal properties. It is used in making incense, perfumes, cosmetics, and carvings. In Ayurveda, Chandan is used for skin care, cooling, and healing. Culturally, it is considered sacred and symbolizes purity, peace, and spirituality.
+      </p>
+      <hr>
+      <p>
+        चंदन सुगंध व औषधी गुणधर्मांसाठी प्रसिद्ध आहे. यापासून धूप, इत्र, सौंदर्यप्रसाधने व कोरीवकाम तयार केले जाते. आयुर्वेदात चंदनाचा वापर त्वचारक्षण, थंडावा व औषधोपचारासाठी होतो. धार्मिकदृष्ट्या चंदन पवित्र मानले जाते व ते शांती व अध्यात्माचे प्रतीक आहे.
+      </p>
+    </section>
+
+    <section>
+      <h2>Photo Gallery / छायाचित्रे</h2>
+      <div class="gallery">
+        <img src="https://i.pinimg.com/736x/73/42/e3/7342e374bda5ae25ea1cbfee7033cacc.jpg" alt="Chandan flowers" loading="lazy" />
+        <img src="https://i.pinimg.com/736x/01/18/f6/0118f611b8b9574baece64c547056de3.jpg" alt="Chandan tree" loading="lazy" />
+        <img src="https://i.pinimg.com/736x/82/91/6d/82916db5151f12ee5a4bb5de78d51222.jpg" alt="Chandan logs" loading="lazy" />
+        <img src="https://i.pinimg.com/1200x/77/33/e3/7733e358102fea87cfdc65d9742aa2ce.jpg" alt="Chandan paste powder" loading="lazy" />
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const sections = document.querySelectorAll('section');
+    function checkSlide() {
+      const triggerBottom = window.innerHeight * 0.88;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) section.classList.add('slide-in-left');
+      });
+    }
+    window.addEventListener('scroll', checkSlide);
+    window.addEventListener('load', checkSlide);
+
+    let currentSlide = 1;
+    const totalSlides = 4;
+    const slideInterval = 3000;
+    function autoSlide() {
+      setInterval(() => {
+        currentSlide = (currentSlide % totalSlides) + 1;
+        const radio = document.getElementById(`radio${currentSlide}`);
+        if (radio) radio.checked = true;
+      }, slideInterval);
+    }
+    window.addEventListener('load', autoSlide);
+  </script>
+</body>
+</html>
